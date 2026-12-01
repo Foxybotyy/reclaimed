@@ -1,0 +1,419 @@
+{
+ "test": {
+  "keys": [
+   [
+    7000,
+    1950
+   ],
+   [
+    8100,
+    2900
+   ],
+   [
+    9750,
+    2900
+   ],
+   [
+    10200,
+    3300
+   ]
+  ],
+  "hour": 11.0,
+  "weapon": 1,
+  "yawOff": 15,
+  "pitch": -8,
+  "spawnT": 9.0,
+  "spawnN": 3,
+  "hold": 4.0,
+  "clearR": 5000,
+  "secs": 16
+ },
+ "g1_explore_day": {
+  "keys": [
+   [
+    -23000,
+    15600
+   ],
+   [
+    -17000,
+    15600
+   ]
+  ],
+  "hour": 17.2,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 7000,
+  "hold": 4.0,
+  "secs": 28,
+  "fpAll": true,
+  "camSpd": 2.5
+ },
+ "g2_interior_day": {
+  "keys": [
+   [
+    -7300,
+    5225
+   ],
+   [
+    -5675,
+    5225
+   ],
+   [
+    -5300,
+    5700
+   ],
+   [
+    -6000,
+    4800
+   ]
+  ],
+  "hour": 15.0,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 5000,
+  "light": true,
+  "hold": 4.0,
+  "secs": 26,
+  "fpAll": true,
+  "camSpd": 2.5
+ },
+ "g3_fight_day": {
+  "keys": [
+   [
+    -14000,
+    15600
+   ],
+   [
+    -9000,
+    15600
+   ]
+  ],
+  "hour": 13.5,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 9000,
+  "spawnT": 3.0,
+  "spawnN": 6,
+  "hold": 4.0,
+  "secs": 26,
+  "fpAll": true,
+  "camSpd": 2.5,
+  "spawnD": 2200,
+  "shootR": 650,
+  "finChance": 1.0
+ },
+ "g4_wolves": {
+  "keys": [
+   [
+    -23000,
+    15600
+   ],
+   [
+    -17000,
+    15600
+   ]
+  ],
+  "hour": 18.4,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 9000,
+  "spawnT": 3.0,
+  "spawnN": 4,
+  "dogs": true,
+  "jog": false,
+  "hold": 4.0,
+  "secs": 22,
+  "fpAll": true,
+  "camSpd": 2.5,
+  "shootR": 900,
+  "finChance": 1.0
+ },
+ "g5_night_explore": {
+  "keys": [
+   [
+    7700,
+    2900
+   ],
+   [
+    8100,
+    2900
+   ],
+   [
+    9750,
+    2900
+   ],
+   [
+    10200,
+    3300
+   ]
+  ],
+  "hour": 21.8,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 6000,
+  "hold": 4.0,
+  "secs": 20,
+  "light": true,
+  "fpAll": true,
+  "camSpd": 2.5
+ },
+ "g6_night_fight": {
+  "keys": [
+   [
+    4000,
+    15600
+   ],
+   [
+    9000,
+    15600
+   ]
+  ],
+  "hour": 21.8,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 9000,
+  "spawnT": 3.0,
+  "spawnN": 12,
+  "hold": 4.0,
+  "secs": 34,
+  "light": true,
+  "fpAll": true,
+  "camSpd": 2.5,
+  "spawnD": 2600,
+  "fightR": 3000,
+  "shootR": 700,
+  "finChance": 1.0
+ },
+ "g7_explore_canyon": {
+  "keys": [
+   [
+    700,
+    17500
+   ],
+   [
+    700,
+    23500
+   ]
+  ],
+  "hour": 16.3,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 9000,
+  "jog": true,
+  "hold": 4.0,
+  "secs": 22,
+  "fpAll": true,
+  "camSpd": 2.5
+ },
+ "g8_zombie_line": {
+  "keys": [
+   [
+    12000,
+    15600
+   ],
+   [
+    15000,
+    15600
+   ]
+  ],
+  "hour": 15.0,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 9000,
+  "spawnT": 2.0,
+  "spawnN": 7,
+  "spawnD": 3000,
+  "fightR": 3600,
+  "hold": 4.0,
+  "secs": 26,
+  "fpAll": true,
+  "camSpd": 2.5,
+  "shootR": 700,
+  "finChance": 1.0
+ },
+ "g9_night_wolves": {
+  "keys": [
+   [
+    -23000,
+    15600
+   ],
+   [
+    -17000,
+    15600
+   ]
+  ],
+  "hour": 22.4,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "clearR": 9000,
+  "spawnT": 3.0,
+  "spawnN": 5,
+  "dogs": true,
+  "jog": false,
+  "hold": 4.0,
+  "secs": 24,
+  "fpAll": true,
+  "camSpd": 2.5,
+  "shootR": 900,
+  "finChance": 1.0,
+  "light": true
+ },
+ "wh_night_fight": {
+  "keys": [
+   [
+    7400,
+    35000
+   ],
+   [
+    7400,
+    31500
+   ],
+   [
+    7000,
+    29500
+   ],
+   [
+    4500,
+    29000
+   ]
+  ],
+  "hour": 22.6,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "camSpd": 2.5,
+  "fpAll": true,
+  "clearR": 6000,
+  "spawnT": 3.0,
+  "spawnN": 10,
+  "spawnD": 2200,
+  "fightR": 3000,
+  "shootR": 900,
+  "finChance": 1.0,
+  "fast": true,
+  "light": true,
+  "hold": 4.0,
+  "secs": 30
+ },
+ "harbour_night_fight": {
+  "keys": [
+   [
+    33000,
+    10000
+   ],
+   [
+    38000,
+    15000
+   ],
+   [
+    41000,
+    19000
+   ]
+  ],
+  "hour": 23.2,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "camSpd": 2.5,
+  "fpAll": true,
+  "clearR": 6000,
+  "spawnT": 3.0,
+  "spawnN": 10,
+  "spawnD": 2400,
+  "fightR": 3000,
+  "shootR": 900,
+  "finChance": 1.0,
+  "fast": true,
+  "light": true,
+  "hold": 4.0,
+  "secs": 28
+ },
+ "park_walk": {
+  "keys": [
+   [
+    -34500,
+    2000
+   ],
+   [
+    -36000,
+    6000
+   ],
+   [
+    -38500,
+    9500
+   ]
+  ],
+  "hour": 16.5,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "camSpd": 2.5,
+  "fpAll": true,
+  "clearR": 7000,
+  "hold": 4.0,
+  "secs": 22
+ },
+ "harbour_walk": {
+  "keys": [
+   [
+    35000,
+    12000
+   ],
+   [
+    38000,
+    15000
+   ],
+   [
+    42000,
+    20000
+   ]
+  ],
+  "hour": 15.5,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "camSpd": 2.5,
+  "fpAll": true,
+  "clearR": 7000,
+  "hold": 4.0,
+  "secs": 22
+ },
+ "wh_night_fight2": {
+  "keys": [
+   [
+    7400,
+    39000
+   ],
+   [
+    7400,
+    34500
+   ]
+  ],
+  "hour": 22.6,
+  "weapon": 1,
+  "yawOff": 0,
+  "pitch": -4,
+  "camSpd": 2.5,
+  "fpAll": true,
+  "clearR": 6000,
+  "spawnT": 3.0,
+  "spawnN": 10,
+  "spawnD": 2400,
+  "fightR": 3000,
+  "shootR": 900,
+  "finChance": 1.0,
+  "fast": true,
+  "light": true,
+  "hold": 4.0,
+  "secs": 30
+ }
+}

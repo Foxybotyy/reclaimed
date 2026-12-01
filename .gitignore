@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+# Unreal build output and caches
+unreal/Binaries/
+unreal/Intermediate/
+unreal/Saved/
+unreal/DerivedDataCache/
+unreal/Content/
+# exported / generated data
+ue_export/
+raw-assets/
+screenshots/
+tools/citygen/public/
+*.mp4
+*.wav
+*.bak*
